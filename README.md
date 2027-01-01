@@ -1,4 +1,4 @@
-![Aarav Malik — Building AI Agents](https://capsule-render.vercel.app/api?type=waving&color=0:0B1838,50:2F7BFF,100:FF2A3D&height=220&section=header&text=Aarav%20Malik&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Building%20AI%20Agents%20%E2%80%94%20FireBull&descAlignY=58&descSize=20)
+![Aarav Malik — Building AI Agents](https://capsule-render.vercel.app/api?type=waving&color=0:0B1838,50:2F7BFF,100:FF2A3D&height=220&section=header&text=Aarav%20Malik&fontSize=56&fontColoor=FFFFFF&fontAlignY=38&desc=Building%20AI%20Agents%20%E2%80%94%20FireBull&descAlignY=58&descSize=20)
 
 ![Building AI agents](https://readme-typing-svg.demolab.com?font=Anton&size=30&duration=2800&pause=900&color=FF2A3D&center=true&vCenter=true&width=700&height=50&lines=BUILDING%20AI%20AGENTS;FIREBULL;FOUNDATION%20PHASE;BUILD%20REAL.%20SHIP%20REAL.)
 
